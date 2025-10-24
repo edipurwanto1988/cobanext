@@ -1,0 +1,11 @@
+name = "cobanext"
+compatibility_date = "2025-10-24"
+compatibility_flags = ["nodejs_compat"]
+
+# Pages build output directory
+pages_build_output_dir = ".next"
+
+# Environment variables for Supabase (you'll need to set these in Cloudflare dashboard)
+[vars]
+# SUPABASE_URL = "your-supabase-url"
+# SUPABASE_ANON_KEY = "your-supabase-anon-key"
